@@ -1,2 +1,2 @@
 # ps5-watch
-Checks PlayStation Direct NL every 15 minutes for PS5 restocks (Astro Bot bundle, certified refurbished Slim) and sends a push notification via ntfy.
+Checks PS5 Slim stock/prices at PlayStation store NL (and DE), Wehkamp, Intertoys and Coolblue every 15 minutes and sends a push notification via ntfy when something is in stock at or near list price. Targets are listed at the top of `check.sh`.
