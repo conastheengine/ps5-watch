@@ -11,7 +11,6 @@ hits=""; hit_url=""; parsed=0; failed=""
 TARGETS=(
 "Sony NL Astro Bot|sony|55000|https://www.playstation.com/nl-nl/ps5/ghost-of-yotei-limited-edition-bundle-black/product/astro-bot-bundle/"
 "Sony NL refurb Slim|sony|55000|https://www.playstation.com/nl-nl/ps5/certified-refurbished-ps5-slim/"
-"Sony DE (ships DE only) Digital+Astro|sony|50000|https://www.playstation.com/api/pdp-redirect/?locale=de-de&id=PSD001-PSDE01834_87-PS5DIGITAL45YE5E"
 "Wehkamp Slim Digital|jsonld|65000|https://www.wehkamp.nl/sony-playstation-5-console-digital-edition-slim-17206985/"
 "Wehkamp Slim Disc|jsonld|65000|https://www.wehkamp.nl/sony-playstation-5-console-slim-17206979/"
 "Intertoys Slim + Astro Bot|jsonld|65000|https://www.intertoys.nl/ps5-slim-plus-astro-bot"
